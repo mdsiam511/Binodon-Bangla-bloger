@@ -1,0 +1,26 @@
+{
+  "name": "binodon-bangladesh",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "vercel dev",
+    "build": "prisma generate && prisma db push",
+    "postinstall": "prisma generate",
+    "db:seed": "prisma db seed"
+  },
+  "dependencies": {
+    "@prisma/client": "^6.19.0",
+    "bcryptjs": "^3.0.2",
+    "jsonwebtoken": "^9.0.2"
+  },
+  "devDependencies": {
+    "prisma": "^6.19.0",
+    "vercel": "^48.1.0"
+  },
+  "prisma": {
+    "seed": "node prisma/seed.js"
+  }
+}
